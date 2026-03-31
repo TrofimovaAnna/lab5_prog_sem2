@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<collection>
+  <ticket>
+    <id>3</id>
+    <name>Dog</name>
+    <coordinates>
+      <x>87.0</x>
+      <y>78</y>
+    </coordinates>
+    <creationDate>2026-03-14T09:55:39.566291200</creationDate>
+    <price>78.0</price>
+    <discount>78</discount>
+    <type>VIP</type>
+    <venue>
+      <id>3</id>
+      <name>Dab</name>
+      <capacity>43</capacity>
+      <type>CINEMA</type>
+    </venue>
+  </ticket>
+  <ticket>
+    <id>4</id>
+    <name>Cat</name>
+    <coordinates>
+      <x>23.0</x>
+      <y>54</y>
+    </coordinates>
+    <creationDate>2026-03-14T09:55:39.566291200</creationDate>
+    <price>6.0</price>
+    <discount>78</discount>
+    <type>USUAL</type>
+    <venue>null</venue>
+  </ticket>
+</collection>

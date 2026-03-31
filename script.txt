@@ -1,0 +1,25 @@
+help
+info
+show
+filter_contains_name cat
+add
+Концерт группы "Кино"
+55.5
+100
+2500.0
+25
+VIP
+yes
+Стадион "Открытие Арена"
+70000
+STADIUM
+add
+Фестиваль "Лето"
+45.0
+200
+800.0
+50
+BUDGETARY
+filter_contains_name Концерт
+save
+exit
